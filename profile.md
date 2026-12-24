@@ -22,6 +22,8 @@ Especialista de Produto, com experiência em Product Ownership e liderança de t
 
 Meu objetivo é construir produtos simples, consistentes e escaláveis, com menos retrabalho e mais previsibilidade.
 
+O que liga a minha trajetória é gostar de resolver problemas. No suporte, criei a documentação que faltava. Em Produto, assumo o que é difícil de destravar. Nos projetos pessoais, construo e testo para entender como as coisas funcionam.
+
 ## O que eu faço
 
 - Conduzo o discovery de funcionalidades e melhorias.
@@ -77,7 +79,37 @@ Product discovery, product ownership, escrita de features, BDD, refinamento func
 Ter passado por vendas, implantação e suporte me dá uma visão próxima do cliente e da operação, que levo para as decisões de Produto.
 
 - Períodos da TM Solutions e da Infohouse: [PREENCHER]
-- Principais resultados: [PREENCHER]
+
+### Principais resultados na SIEG
+
+**Em Produto**
+
+- **Gestão de IRPF (SIEG IR):** liderei a criação do produto, da definição das regras e prioridades à condução do time. Ele ampliou a atuação da SIEG, até a declaração das pessoas físicas atendidas pelo contador.
+  - *Por que é complexo:* as regras do imposto de renda são revistas todo ano, e a entrega se concentra em poucos meses. Em 2026, foram mais de 44 milhões de declarações no país.
+- **Controle de Pendências (antigo IRIS):** participei, com o time, da reconstrução do produto e da integração por API com o Serpro, que deixou as consultas mais rápidas.
+  - *Por que é complexo:* são dados fiscais protegidos. O acesso depende de certificado digital e da autorização de cada contribuinte, e as consultas são cobradas por uso.
+- **Automações de prefeituras:** apoiei a documentação e treinei os times de Produto, Comercial e Suporte.
+  - *Por que é complexo:* o Brasil tem 5.570 municípios, e a nota de serviço se desenvolveu com centenas de padrões diferentes. O padrão nacional ainda está unificando esse cenário.
+
+**Em Suporte**
+
+- **Documentação:** criei materiais próprios onde não havia documentação, para responder clientes e colegas com segurança. Esse trabalho próximo do desenvolvimento me levou para Produto.
+- **Versões do aplicativo:** assumi o controle das versões no suporte N2.
+- **Ferramenta de atendimento:** apoiei a migração do Zendesk para o Movidesk.
+
+**No dia a dia**
+
+- Sou referência para opiniões, análise de viabilidade e problemas difíceis de destravar.
+
+## Projetos pessoais e aprendizado em IA
+
+Não atuo como desenvolvedora. Uso IA para construir, testar e entender melhor a tecnologia por trás dos produtos.
+
+- **FiscalFacil** (2026, estudo em andamento): aplicação local para documentos fiscais, com cuidado especial na proteção de certificados digitais. O estudo virou uma proposta, que apresentei à SIEG, para dar ao cliente mais segurança e confiança na consulta das suas notas.
+- **Mapa mental interativo** (2026, versão 2 entregue): feito com React e Excalidraw, permite expandir e recolher os ramos.
+- **Migração de uma automação** (2026, em andamento): do Google Apps Script para o Supabase, com rotinas agendadas e controle de acesso aos dados.
+- **Agentes de IA** (2026, em estudo): como dar contexto, ferramentas e etapas de trabalho a um assistente, com Claude Projects, Cowork e Code.
+- **Assistente para atendimento** (2026, ideia em exploração): apoio às respostas a clientes, sem inventar informações.
 
 ## Formação
 
