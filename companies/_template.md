@@ -1,7 +1,7 @@
 # Empresa: [NOME]
 
-> Copie este arquivo para cada empresa (ex.: `empresas/nome-da-empresa.md`).
-> Use sempre junto com o `perfil.md`. Atualizado em: [DATA]
+> Copie este arquivo para cada empresa (ex.: `companies/company-name.md`).
+> Use sempre junto com o `profile.md`. Atualizado em: [DATA]
 
 ## A empresa
 

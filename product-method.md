@@ -1,6 +1,6 @@
 # Meu método de Produto
 
-> Use junto com o `perfil.md` quando o trabalho for discovery, feature, refinamento ou revisão.
+> Use junto com o `profile.md` quando o trabalho for discovery, feature, refinamento ou revisão.
 
 ## 1. Discovery
 
