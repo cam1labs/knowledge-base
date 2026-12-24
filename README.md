@@ -4,10 +4,10 @@ Meu perfil profissional em texto simples, para usar como contexto em qualquer IA
 
 | Arquivo | Para que serve |
 |---|---|
-| [perfil.md](perfil.md) | Quem sou, o que faço, como trabalho e como a IA deve trabalhar comigo |
-| [metodo-produto.md](metodo-produto.md) | Discovery, regras de negócio, features, BDD, refinamento e revisão |
-| [modelos.md](modelos.md) | Modelos de discovery, feature e refinamento para copiar |
-| [empresas/_modelo.md](empresas/_modelo.md) | Modelo do contexto de cada empresa |
-| [COMO-USAR.md](COMO-USAR.md) | Como levar isso para Claude, ChatGPT, Gemini e outras IAs |
+| [profile.md](profile.md) | Quem sou, o que faço, como trabalho e como a IA deve trabalhar comigo |
+| [product-method.md](product-method.md) | Discovery, regras de negócio, features, BDD, refinamento e revisão |
+| [templates.md](templates.md) | Modelos de discovery, feature e refinamento para copiar |
+| [companies/_template.md](companies/_template.md) | Modelo do contexto de cada empresa |
+| [how-to-use.md](how-to-use.md) | Como levar isso para Claude, ChatGPT, Gemini e outras IAs |
 
 **Atenção:** não coloque aqui o contexto preenchido de uma empresa enquanto este repositório for público.

@@ -1,6 +1,6 @@
 # Como usar o cam1labs em cada IA
 
-Regra geral: leve o `perfil.md` e só o arquivo da empresa em que você está trabalhando. Para trabalho de Produto, some o `metodo-produto.md` e o `modelos.md`.
+Regra geral: leve o `profile.md` e só o arquivo da empresa em que você está trabalhando. Para trabalho de Produto, some o `product-method.md` e o `templates.md`.
 Crie um espaço separado por empresa, para um contexto não vazar para outro.
 
 ## Claude
@@ -24,7 +24,7 @@ O Google informa que os Gems passam a ser "skills" em contas pessoais a partir d
 Anexe os arquivos, ou cole o texto deles, no começo da conversa.
 
 ## Frase para as instruções
-> Leia o perfil.md e o arquivo da empresa antes de responder. Siga a seção "Instruções para a IA" do perfil. Se um dado estiver como [PREENCHER], pergunte em vez de inventar.
+> Leia o profile.md e o arquivo da empresa antes de responder. Siga a seção "Instruções para a IA" do perfil. Se um dado estiver como [PREENCHER], pergunte em vez de inventar.
 
 ## Cuidado
 Antes de colocar informação de uma empresa em uma IA, confira se a empresa permite. Não inclua senhas, dados de clientes nem documentos pessoais.
