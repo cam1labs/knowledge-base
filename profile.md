@@ -18,7 +18,7 @@
 
 ## Quem eu sou
 
-Product Owner e Líder Técnica de Produtos Digitais. Transformo necessidades de negócio em soluções claras, implementáveis e de alto impacto, alinhando Produto, Engenharia, QA, Design e stakeholders.
+Especialista de Produto, com experiência em Product Ownership e liderança de time. Transformo necessidades de negócio em soluções claras, implementáveis e de alto impacto, alinhando Produto, Engenharia, QA, Design e stakeholders.
 
 Meu objetivo é construir produtos simples, consistentes e escaláveis, com menos retrabalho e mais previsibilidade.
 
@@ -61,7 +61,28 @@ Azure DevOps, Notion, GitHub, Figma, Mixpanel e IA para discovery, documentaçã
 
 Product discovery, product ownership, escrita de features, BDD, refinamento funcional, mapeamento de regras de negócio, gestão de backlog, priorização, comunicação entre áreas e melhoria de processos de Produto.
 
-## Experiência e formação
+## Experiência
 
-- Empresas, períodos e principais resultados: [PREENCHER]
-- Formação, cursos e idiomas: [PREENCHER]
+**SIEG Soluções Fiscais** (novembro de 2017 até hoje)
+- **Especialista de Produto** (desde outubro de 2026): migrei da liderança para a trilha de especialista.
+- **Liderança de Produto** (2022 a outubro de 2026): comecei como a única pessoa da área e cheguei a liderar um time de 5 pessoas.
+- **Implantação e suporte** (a partir de 2017): implantação do sistema, suporte N1 e N2, pós-venda e atendimento ao cliente final.
+
+**TM Solutions**
+- **Analista de suporte:** atendimento remoto aos caixas eletrônicos das agências da Caixa Econômica Federal.
+
+**Infohouse**
+- **Vendas e e-commerce:** venda de produtos de informática e, depois, atuação no e-commerce.
+
+Ter passado por vendas, implantação e suporte me dá uma visão próxima do cliente e da operação, que levo para as decisões de Produto.
+
+- Períodos da TM Solutions e da Infohouse: [PREENCHER]
+- Principais resultados: [PREENCHER]
+
+## Formação
+
+- Especialização em Gestão e Governança da Tecnologia da Informação, Senac (2017).
+- Sistemas para Web, Estácio.
+- Cursos de Produto da PM3 (em andamento).
+- Product Camp, São Paulo: participante desde 2024.
+- Idiomas: [PREENCHER]
