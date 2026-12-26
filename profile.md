@@ -91,6 +91,7 @@ Ter passado por vendas, implantação e suporte me dá uma visão próxima do cl
 Não atuo como desenvolvedora. Uso IA para construir, testar e entender melhor a tecnologia por trás dos produtos.
 
 - **Contratos e vouchers de uma locadora de veículos** (desde abril de 2025): sistema web que a dona usa pelo celular, com os dados do voucher reaproveitados no contrato. [Ver o case](case-studies/vehicle-rental-documents.md).
+- **Painel financeiro de um condomínio** (2026): página única que reúne os balancetes mensais e os pontos de atenção, para dar transparência aos moradores. [Ver o case](case-studies/condo-financial-dashboard.md).
 - **FiscalFacil** (2026, estudo em andamento): aplicação local para documentos fiscais, com cuidado especial na proteção de certificados digitais. O estudo virou uma proposta, que apresentei à SIEG, para dar ao cliente mais segurança e confiança na consulta das suas notas.
 - **Mapa mental interativo** (2026, versão 2 entregue): feito com React e Excalidraw, permite expandir e recolher os ramos.
 - **Migração de uma automação** (2026, em andamento): do Google Apps Script para o Supabase, com rotinas agendadas e controle de acesso aos dados.
