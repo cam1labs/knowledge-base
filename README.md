@@ -5,7 +5,7 @@ Meu perfil profissional em texto simples, para usar como contexto em qualquer IA
 | Arquivo | Para que serve |
 |---|---|
 | [profile.md](profile.md) | Quem sou, o que faço, como trabalho e como a IA deve trabalhar comigo |
-| [case-studies/vehicle-rental-documents.md](case-studies/vehicle-rental-documents.md) | Case de produto: contratos e vouchers de uma locadora de veículos |
+| [case-studies/](case-studies) | Meus cases de produto |
 | [product-method.md](product-method.md) | Discovery, regras de negócio, features, BDD, refinamento e revisão |
 | [templates.md](templates.md) | Modelos de discovery, feature e refinamento para copiar |
 | [companies/_template.md](companies/_template.md) | Modelo do contexto de cada empresa |
