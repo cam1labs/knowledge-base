@@ -103,7 +103,7 @@ Não atuo como desenvolvedora. Uso IA para construir, testar e entender melhor a
 - Sistemas para Web, Estácio.
 - Cursos de Produto da PM3 (em andamento).
 - Product Camp, São Paulo: participante desde 2024.
-- Idiomas: [PREENCHER]
+- Idiomas: português nativo; inglês com leitura intermediária e conversação básica.
 
 ## Instruções para a IA
 

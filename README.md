@@ -6,6 +6,7 @@ Aqui estão meu perfil, meu jeito de trabalhar com Produto e os meus cases.
 
 - **Case em destaque:** [automação de contratos e vouchers para uma locadora de veículos](case-studies/vehicle-rental-documents.md)
 - **Site:** [cam1la.com](https://cam1la.com)
+- **LinkedIn:** [linkedin.com/in/cam1las](https://www.linkedin.com/in/cam1las)
 
 ## O que tem aqui
 
