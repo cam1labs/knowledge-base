@@ -1,4 +1,4 @@
-# Como usar o cam1labs em cada IA
+# Como usar esta base em cada IA
 
 Regra geral: leve o `profile.md` e só o arquivo da empresa em que você está trabalhando. Para trabalho de Produto, some o `product-method.md` e o `templates.md`.
 Crie um espaço separado por empresa, para um contexto não vazar para outro.
