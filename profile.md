@@ -103,9 +103,8 @@ Não atuo como desenvolvedora. Uso IA para construir, testar e entender melhor a
 ## Formação
 
 - Especialização em Gestão e Governança da Tecnologia da Informação, Senac (2017).
-- Sistemas para Web, Estácio.
-- Cursos de Produto da PM3 (em andamento).
-- Product Camp, São Paulo: participante desde 2024.
+- Web Design e e-Commerce, Centro Universitário Estácio (2006).
+- Formação Product Management, PM3 (previsão de conclusão: março de 2027).
 - Idiomas: português nativo; inglês com leitura intermediária e conversação básica.
 
 ## Instruções para a IA
