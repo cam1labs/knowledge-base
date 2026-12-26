@@ -51,19 +51,21 @@ Product discovery, product ownership, escrita de features, BDD, refinamento func
 
 ## Experiência
 
+Vendi hardware, cuidei de operações de e-commerce e dei suporte a caixas eletrônicos antes de chegar aos produtos fiscais. Essa trajetória me ensinou a olhar para um produto além da funcionalidade: considerar quem opera, quem usa e o que acontece depois de cada decisão.
+
 **SIEG Soluções Fiscais** (novembro de 2017 até hoje)
-- **Especialista de Produto** (desde outubro de 2026): migrei da liderança para a trilha de especialista.
-- **Liderança de Produto** (2022 a outubro de 2026): comecei como a única pessoa da área e cheguei a liderar um time de 5 pessoas.
-- **Implantação e suporte** (a partir de 2017): implantação do sistema, suporte N1 e N2, pós-venda e atendimento ao cliente final.
+
+- **Especialista de Produto** (desde outubro de 2026): depois de estruturar e liderar a área, escolhi seguir a trilha de especialista. Quero aprofundar minha atuação em problemas complexos, decisões de produto e construção de soluções.
+- **Liderança de Produto** (2022 a outubro de 2026): a área era nova na SIEG, e eu aprendi enquanto a estruturava. Comecei sozinha e cheguei a liderar um time de cinco pessoas.
+- **Implantação e suporte** (2017 a 2022): passei por implantação, suporte N1 e N2, pós-venda e atendimento, sempre perto dos problemas reais dos clientes. Essa proximidade com os sistemas e com o desenvolvimento me levou para Produto.
 
 **TM Solutions** (novembro de 2012 a julho de 2017)
-- **Analista de suporte:** atendimento remoto aos caixas eletrônicos das agências da Caixa Econômica Federal.
+
+- **Analista de suporte:** fazia o suporte remoto dos caixas eletrônicos das agências da Caixa Econômica Federal e coordenava os fornecedores quando o atendimento precisava ser no local. A governança era madura, com processos bem definidos e várias equipes envolvidas. Conquistei espaço por conhecer a fundo o processo e os sistemas.
 
 **Infohouse** (maio de 2008 a outubro de 2012)
-- **Vendas e e-commerce:** venda de produtos de informática e, depois, atuação no e-commerce.
 
-Ter passado por vendas, implantação e suporte me dá uma visão próxima do cliente e da operação, que levo para as decisões de Produto.
-
+- **Vendas e e-commerce:** comecei vendendo produtos de informática, e a curiosidade me levou a conhecer o hardware, de processadores a memórias. Com o crescimento do e-commerce, migrei para a loja virtual. Cuidava dos pedidos, da conferência de peso e medidas ao envio pelos Correios, com atenção à prevenção de fraudes.
 
 ### Principais resultados na SIEG
 
@@ -71,9 +73,9 @@ Ter passado por vendas, implantação e suporte me dá uma visão próxima do cl
 
 - **Gestão de IRPF (SIEG IR):** liderei a criação do produto, da definição das regras e prioridades à condução do time. Ele ampliou a atuação da SIEG, até a declaração das pessoas físicas atendidas pelo contador.
   - *Por que é complexo:* as regras do imposto de renda são revistas todo ano, e a entrega se concentra em poucos meses. Em 2026, foram mais de 44 milhões de declarações no país.
-- **Controle de Pendências (antigo IRIS):** participei, com o time, da reconstrução do produto e da integração por API com o Serpro, que deixou as consultas mais rápidas.
+- **Controle de Pendências (antigo IRIS):** participei, com o time, da reconstrução do produto e da integração por API com o Serpro. As consultas ficaram mais rápidas, e as reclamações diminuíram.
   - *Por que é complexo:* são dados fiscais protegidos. O acesso depende de certificado digital e da autorização de cada contribuinte, e as consultas são cobradas por uso.
-- **Automações de prefeituras:** apoiei a documentação e treinei os times de Produto, Comercial e Suporte.
+- **Automações de prefeituras:** estudei as diferenças entre as prefeituras, apoiei a documentação e treinei os times do Comercial e do Suporte. Ficou mais fácil para eles vender, treinar e dar suporte.
   - *Por que é complexo:* o Brasil tem 5.570 municípios, e a nota de serviço se desenvolveu com centenas de padrões diferentes. O padrão nacional ainda está unificando esse cenário.
 
 **Em Suporte**
